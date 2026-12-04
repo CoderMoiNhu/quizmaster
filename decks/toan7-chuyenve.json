@@ -1,0 +1,607 @@
+{
+  "id": "deck-toan7-chuyenve",
+  "subject": "Toán 7",
+  "title": "Chuyên đề: Quy tắc chuyển vế đổi dấu tìm ẩn",
+  "questions": [
+    {
+      "id": "cv7-1",
+      "question": "Cho đẳng thức $y + 5 = 12$. Khi chuyển $+5$ từ vế trái sang vế phải, ta được:",
+      "options": [
+        "$y = 12 - 5$",
+        "$y = 12 + 5$",
+        "$y = -12 + 5$",
+        "$y = -12 - 5$"
+      ],
+      "answer": 0,
+      "explanation": "Khi chuyển $+5$ từ vế trái sang vế phải, ta phải đổi dấu thành $-5$, được $y = 12 - 5$."
+    },
+    {
+      "id": "cv7-2",
+      "question": "Cho đẳng thức $z - 7 = 10$. Áp dụng quy tắc chuyển vế, ta được:",
+      "options": [
+        "$z = 10 - 7$",
+        "$z = 10 + 7$",
+        "$z = -10 + 7$",
+        "$z = -10 - 7$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $-7$ sang vế phải đổi dấu thành $+7$, ta được $z = 10 + 7$."
+    },
+    {
+      "id": "cv7-3",
+      "question": "Cho đẳng thức $t + \\frac{2}{3} = \\frac{5}{3}$. Khi chuyển $\\frac{2}{3}$ sang vế phải, ta được:",
+      "options": [
+        "$t = \\frac{5}{3} + \\frac{2}{3}$",
+        "$t = -\\frac{5}{3} - \\frac{2}{3}$",
+        "$t = \\frac{5}{3} - \\frac{2}{3}$",
+        "$t = \\frac{2}{3} - \\frac{5}{3}$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $+\\frac{2}{3}$ sang vế phải đổi dấu thành $-\\frac{2}{3}$, ta được $t = \\frac{5}{3} - \\frac{2}{3}$."
+    },
+    {
+      "id": "cv7-4",
+      "question": "Cho đẳng thức $m - \\frac{1}{4} = \\frac{3}{4}$. Bước chuyển vế đúng là:",
+      "options": [
+        "$m = \\frac{3}{4} - \\frac{1}{4}$",
+        "$m = \\frac{3}{4} + \\frac{1}{4}$",
+        "$m = -\\frac{3}{4} + \\frac{1}{4}$",
+        "$m = -\\frac{3}{4} - \\frac{1}{4}$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $-\\frac{1}{4}$ sang vế phải đổi dấu thành $+\\frac{1}{4}$, ta được $m = \\frac{3}{4} + \\frac{1}{4}$."
+    },
+    {
+      "id": "cv7-5",
+      "question": "Cho đẳng thức $8 - n = 3$. Nếu giữ nguyên $-n$ ở vế trái và chuyển $8$ sang vế phải, ta được:",
+      "options": [
+        "$-n = 3 + 8$",
+        "$-n = 3 - 8$",
+        "$n = 3 - 8$",
+        "$-n = -3 - 8$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $+8$ sang vế phải đổi dấu thành $-8$, giữ nguyên $-n$ ở vế trái: $-n = 3 - 8$."
+    },
+    {
+      "id": "cv7-6",
+      "question": "Cho đẳng thức $15 - p = 9$. Nếu chuyển $-p$ sang vế phải và chuyển $9$ sang vế trái, ta được:",
+      "options": [
+        "$15 + 9 = p$",
+        "$15 - 9 = -p$",
+        "$15 - 9 = p$",
+        "$-15 - 9 = p$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $-p$ sang vế phải thành $+p$ và $+9$ sang vế trái thành $-9$, được $15 - 9 = p$."
+    },
+    {
+      "id": "cv7-7",
+      "question": "Cho đẳng thức $-k + 6 = -2$. Khi chuyển $+6$ sang vế phải, ta được:",
+      "options": [
+        "$-k = -2 - 6$",
+        "$-k = -2 + 6$",
+        "$k = -2 - 6$",
+        "$-k = 2 - 6$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $+6$ sang vế phải đổi dấu thành $-6$, ta được $-k = -2 - 6$."
+    },
+    {
+      "id": "cv7-8",
+      "question": "Cho đẳng thức $u + (-4) = 11$. Bước biến đổi chuyển vế nào sau đây đúng?",
+      "options": [
+        "$u = 11 - 4$",
+        "$u = 11 + 4$",
+        "$u = -11 + 4$",
+        "$u = -11 - 4$"
+      ],
+      "answer": 1,
+      "explanation": "$u + (-4) = u - 4 = 11$. Chuyển $-4$ sang vế phải đổi dấu thành $+4$, được $u = 11 + 4$."
+    },
+    {
+      "id": "cv7-9",
+      "question": "Cho đẳng thức $v - (-3) = 7$. Sau khi bỏ ngoặc và chuyển vế, ta được:",
+      "options": [
+        "$v = 7 + 3$",
+        "$v = 7 - 3$",
+        "$v = -7 - 3$",
+        "$v = -7 + 3$"
+      ],
+      "answer": 1,
+      "explanation": "Bỏ ngoặc: $v + 3 = 7$. Chuyển $+3$ sang vế phải đổi dấu thành $-3$, được $v = 7 - 3$."
+    },
+    {
+      "id": "cv7-10",
+      "question": "Cho đẳng thức $2a - 9 = 5$. Bước chuyển vế đầu tiên đúng là:",
+      "options": [
+        "$2a = 5 - 9$",
+        "$2a = 5 + 9$",
+        "$2a = -5 + 9$",
+        "$-2a = 5 + 9$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $-9$ sang vế phải đổi dấu thành $+9$, ta được $2a = 5 + 9$."
+    },
+    {
+      "id": "cv7-11",
+      "question": "Cho đẳng thức $3b + \\frac{1}{2} = -\\frac{3}{2}$. Bước chuyển vế đầu tiên đúng là:",
+      "options": [
+        "$3b = -\\frac{3}{2} + \\frac{1}{2}$",
+        "$3b = \\frac{3}{2} - \\frac{1}{2}$",
+        "$3b = -\\frac{3}{2} - \\frac{1}{2}$",
+        "$-3b = -\\frac{3}{2} - \\frac{1}{2}$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $+\\frac{1}{2}$ sang vế phải đổi dấu thành $-\\frac{1}{2}$, được $3b = -\\frac{3}{2} - \\frac{1}{2}$."
+    },
+    {
+      "id": "cv7-12",
+      "question": "Cho đẳng thức $4 - 5c = 14$. Khi chuyển $4$ sang vế phải, ta được:",
+      "options": [
+        "$-5c = 14 - 4$",
+        "$5c = 14 - 4$",
+        "$-5c = 14 + 4$",
+        "$-5c = -14 - 4$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $+4$ sang vế phải đổi dấu thành $-4$, giữ nguyên $-5c$: $-5c = 14 - 4$."
+    },
+    {
+      "id": "cv7-13",
+      "question": "Cho đẳng thức $3d = d + 10$. Khi chuyển ẩn $d$ từ vế phải sang vế trái, ta được:",
+      "options": [
+        "$3d + d = 10$",
+        "$3d - d = -10$",
+        "$3d - d = 10$",
+        "$-3d - d = 10$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $+d$ từ vế phải sang vế trái đổi dấu thành $-d$, ta được $3d - d = 10$."
+    },
+    {
+      "id": "cv7-14",
+      "question": "Cho đẳng thức $5e - 2 = 2e$. Khi chuyển các hạng tử chứa ẩn về vế trái và số về vế phải, ta được:",
+      "options": [
+        "$5e + 2e = 2$",
+        "$5e - 2e = -2$",
+        "$5e - 2e = 2$",
+        "$5e + 2e = -2$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $+2e$ sang vế trái thành $-2e$ và $-2$ sang vế phải thành $+2$, được $5e - 2e = 2$."
+    },
+    {
+      "id": "cv7-15",
+      "question": "Cho đẳng thức $4g + 3 = g - 6$. Phép chuyển vế đúng là:",
+      "options": [
+        "$4g - g = -6 - 3$",
+        "$4g + g = -6 - 3$",
+        "$4g - g = -6 + 3$",
+        "$4g - g = 6 - 3$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $+g$ sang vế trái thành $-g$, chuyển $+3$ sang vế phải thành $-3$: $4g - g = -6 - 3$."
+    },
+    {
+      "id": "cv7-16",
+      "question": "Cho đẳng thức $2h - 5 = -3h + 1$. Phép chuyển vế đúng là:",
+      "options": [
+        "$2h - 3h = 1 + 5$",
+        "$2h + 3h = 1 - 5$",
+        "$2h + 3h = 1 + 5$",
+        "$2h + 3h = -1 + 5$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $-3h$ sang vế trái thành $+3h$ và $-5$ sang vế phải thành $+5$: $2h + 3h = 1 + 5$."
+    },
+    {
+      "id": "cv7-17",
+      "question": "Cho đẳng thức $ab + 12 = 20$ (coi $ab$ là một ẩn số). Khi chuyển $+12$ sang vế phải, ta được:",
+      "options": [
+        "$ab = 20 + 12$",
+        "$ab = 20 - 12$",
+        "$ab = 12 - 20$",
+        "$-ab = 20 - 12$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $+12$ sang vế phải đổi dấu thành $-12$, ta được $ab = 20 - 12$."
+    },
+    {
+      "id": "cv7-18",
+      "question": "Cho đẳng thức $18 - bc = 7$ (coi $bc$ là một ẩn số). Đẳng thức nào sau đây đúng?",
+      "options": [
+        "$bc = 18 + 7$",
+        "$bc = 7 - 18$",
+        "$bc = 18 - 7$",
+        "$-bc = 18 - 7$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $-bc$ sang vế phải thành $+bc$, chuyển $+7$ sang vế trái thành $-7$: $18 - 7 = bc$."
+    },
+    {
+      "id": "cv7-19",
+      "question": "Cho đẳng thức $cd - \\frac{3}{5} = -\\frac{2}{5}$ (coi $cd$ là một ẩn số). Bước chuyển vế đúng là:",
+      "options": [
+        "$cd = -\\frac{2}{5} - \\frac{3}{5}$",
+        "$cd = \\frac{2}{5} + \\frac{3}{5}$",
+        "$cd = -\\frac{2}{5} + \\frac{3}{5}$",
+        "$cd = \\frac{3}{5} + \\frac{2}{5}$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $-\\frac{3}{5}$ sang vế phải đổi dấu thành $+\\frac{3}{5}$, được $cd = -\\frac{2}{5} + \\frac{3}{5}$."
+    },
+    {
+      "id": "cv7-20",
+      "question": "Cho đẳng thức $w + y - z = 10$. Nếu giữ nguyên $w$ ở vế trái và chuyển $y, -z$ sang vế phải, ta được:",
+      "options": [
+        "$w = 10 - y - z$",
+        "$w = 10 + y - z$",
+        "$w = 10 + y + z$",
+        "$w = 10 - y + z$"
+      ],
+      "answer": 3,
+      "explanation": "Chuyển $+y$ sang vế phải thành $-y$ và $-z$ sang vế phải thành $+z$: $w = 10 - y + z$."
+    },
+    {
+      "id": "cv7-21",
+      "question": "Tìm $y$, biết: $y + 8 = 3$",
+      "options": [
+        "$y = 5$",
+        "$y = -5$",
+        "$y = 11$",
+        "$y = -11$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $+8$ sang vế phải thành $-8$: $y = 3 - 8 = -5$."
+    },
+    {
+      "id": "cv7-22",
+      "question": "Tìm $z$, biết: $z - 6 = -4$",
+      "options": [
+        "$z = -10$",
+        "$z = 10$",
+        "$z = 2$",
+        "$z = -2$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $-6$ sang vế phải thành $+6$: $z = -4 + 6 = 2$."
+    },
+    {
+      "id": "cv7-23",
+      "question": "Tìm $t$, biết: $t - 9 = -15$",
+      "options": [
+        "$t = -6$",
+        "$t = 6$",
+        "$t = -24$",
+        "$t = 24$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $-9$ sang vế phải thành $+9$: $t = -15 + 9 = -6$."
+    },
+    {
+      "id": "cv7-24",
+      "question": "Tìm $m$, biết: $10 - m = 14$",
+      "options": [
+        "$m = 4$",
+        "$m = -4$",
+        "$m = 24$",
+        "$m = -24$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $-m$ sang vế phải thành $+m$ và $+14$ sang vế trái thành $-14$: $m = 10 - 14 = -4$."
+    },
+    {
+      "id": "cv7-25",
+      "question": "Tìm $n$, biết: $-5 - n = 2$",
+      "options": [
+        "$n = -7$",
+        "$n = 7$",
+        "$n = -3$",
+        "$n = 3$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $-n$ sang vế phải thành $+n$ và $+2$ sang vế trái thành $-2$: $n = -5 - 2 = -7$."
+    },
+    {
+      "id": "cv7-26",
+      "question": "Tìm $p$, biết: $-p + 4 = 10$",
+      "options": [
+        "$p = 6$",
+        "$p = 14$",
+        "$p = -6$",
+        "$p = -14$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $+4$ sang vế phải thành $-4$: $-p = 10 - 4 = 6 \\Rightarrow p = -6$."
+    },
+    {
+      "id": "cv7-27",
+      "question": "Tìm $k$, biết: $k + \\frac{3}{7} = \\frac{1}{7}$",
+      "options": [
+        "$k = \\frac{4}{7}$",
+        "$k = -\\frac{2}{7}$",
+        "$k = \\frac{2}{7}$",
+        "$k = -\\frac{4}{7}$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $+\\frac{3}{7}$ sang vế phải thành $-\\frac{3}{7}$: $k = \\frac{1}{7} - \\frac{3}{7} = -\\frac{2}{7}$."
+    },
+    {
+      "id": "cv7-28",
+      "question": "Tìm $u$, biết: $u - \\frac{4}{9} = -\\frac{7}{9}$",
+      "options": [
+        "$u = -\\frac{1}{3}$",
+        "$u = \\frac{1}{3}$",
+        "$u = -\\frac{11}{9}$",
+        "$u = \\frac{11}{9}$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $-\\frac{4}{9}$ sang vế phải thành $+\\frac{4}{9}$: $u = -\\frac{7}{9} + \\frac{4}{9} = -\\frac{3}{9} = -\\frac{1}{3}$."
+    },
+    {
+      "id": "cv7-29",
+      "question": "Tìm $v$, biết: $\\frac{5}{8} - v = \\frac{7}{8}$",
+      "options": [
+        "$v = \\frac{1}{4}$",
+        "$v = -\\frac{1}{4}$",
+        "$v = \\frac{3}{2}$",
+        "$v = -\\frac{3}{2}$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $-v$ sang vế phải thành $+v$ và $+\\frac{7}{8}$ sang vế trái thành $-\\frac{7}{8}$: $v = \\frac{5}{8} - \\frac{7}{8} = -\\frac{2}{8} = -\\frac{1}{4}$."
+    },
+    {
+      "id": "cv7-30",
+      "question": "Tìm $a$, biết: $-\\frac{2}{5} - a = \\frac{3}{5}$",
+      "options": [
+        "$a = 1$",
+        "$a = -\\frac{1}{5}$",
+        "$a = -1$",
+        "$a = \\frac{1}{5}$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $-a$ sang vế phải thành $+a$ và $+\\frac{3}{5}$ sang vế trái thành $-\\frac{3}{5}$: $a = -\\frac{2}{5} - \\frac{3}{5} = -\\frac{5}{5} = -1$."
+    },
+    {
+      "id": "cv7-31",
+      "question": "Tìm $b$, biết: $b + 1,5 = 0,5$",
+      "options": [
+        "$b = 1$",
+        "$b = -1$",
+        "$b = 2$",
+        "$b = -2$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $+1,5$ sang vế phải thành $-1,5$: $b = 0,5 - 1,5 = -1$."
+    },
+    {
+      "id": "cv7-32",
+      "question": "Tìm $c$, biết: $c - 2,5 = -2,5$",
+      "options": [
+        "$c = 5$",
+        "$c = -5$",
+        "$c = 0$",
+        "$c = 1$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $-2,5$ sang vế phải thành $+2,5$: $c = -2,5 + 2,5 = 0$."
+    },
+    {
+      "id": "cv7-33",
+      "question": "Tìm $d$, biết: $3,2 - d = 4,2$",
+      "options": [
+        "$d = -1$",
+        "$d = 1$",
+        "$d = 7,4$",
+        "$d = -7,4$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $-d$ sang vế phải thành $+d$ và $+4,2$ sang vế trái thành $-4,2$: $d = 3,2 - 4,2 = -1$."
+    },
+    {
+      "id": "cv7-34",
+      "question": "Tìm $e$, biết: $2e - 1 = 9$",
+      "options": [
+        "$e = 4$",
+        "$e = 5$",
+        "$e = -5$",
+        "$e = 10$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $-1$ sang vế phải thành $+1$: $2e = 9 + 1 = 10 \\Rightarrow e = 5$."
+    },
+    {
+      "id": "cv7-35",
+      "question": "Tìm $g$, biết: $3g + 7 = 1$",
+      "options": [
+        "$g = 2$",
+        "$g = \\frac{8}{3}$",
+        "$g = -2$",
+        "$g = -\\frac{8}{3}$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $+7$ sang vế phải thành $-7$: $3g = 1 - 7 = -6 \\Rightarrow g = -2$."
+    },
+    {
+      "id": "cv7-36",
+      "question": "Tìm $h$, biết: $11 - 2h = 5$",
+      "options": [
+        "$h = 3$",
+        "$h = -3$",
+        "$h = 8$",
+        "$h = -8$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $-2h$ sang vế phải thành $+2h$ và $+5$ sang vế trái thành $-5$: $2h = 11 - 5 = 6 \\Rightarrow h = 3$."
+    },
+    {
+      "id": "cv7-37",
+      "question": "Tìm $ab$ (coi $ab$ là một ẩn số), biết: $ab + 20 = 5$",
+      "options": [
+        "$ab = 15$",
+        "$ab = -25$",
+        "$ab = -15$",
+        "$ab = 25$"
+      ],
+      "answer": 2,
+      "explanation": "Chuyển $+20$ sang vế phải thành $-20$: $ab = 5 - 20 = -15$."
+    },
+    {
+      "id": "cv7-38",
+      "question": "Tìm $bc$ (coi $bc$ là một ẩn số), biết: $bc - 12 = -20$",
+      "options": [
+        "$bc = -32$",
+        "$bc = 8$",
+        "$bc = 32$",
+        "$bc = -8$"
+      ],
+      "answer": 3,
+      "explanation": "Chuyển $-12$ sang vế phải thành $+12$: $bc = -20 + 12 = -8$."
+    },
+    {
+      "id": "cv7-39",
+      "question": "Tìm $cd$ (coi $cd$ là một ẩn số), biết: $2cd + 3 = cd - 4$",
+      "options": [
+        "$cd = -1$",
+        "$cd = -7$",
+        "$cd = 7$",
+        "$cd = 1$"
+      ],
+      "answer": 1,
+      "explanation": "Chuyển $+cd$ sang vế trái thành $-cd$ và $+3$ sang vế phải thành $-3$: $2cd - cd = -4 - 3 \\Rightarrow cd = -7$."
+    },
+    {
+      "id": "cv7-40",
+      "question": "Tìm $de$ (coi $de$ là một ẩn số), biết: $5 - de = 2de - 4$",
+      "options": [
+        "$de = 3$",
+        "$de = -3$",
+        "$de = \\frac{1}{3}$",
+        "$de = 9$"
+      ],
+      "answer": 0,
+      "explanation": "Chuyển $-de$ sang vế phải thành $+de$ và $-4$ sang vế trái thành $+4$: $5 + 4 = 2de + de \\Rightarrow 3de = 9 \\Rightarrow de = 3$."
+    },
+    {
+      "id": "cv7-41",
+      "question": "Cho đẳng thức $10 - (y + 3) = 4$. Sau khi bỏ dấu ngoặc, đẳng thức trở thành:",
+      "options": [
+        "$10 - y + 3 = 4$",
+        "$10 - y - 3 = 4$",
+        "$10 + y - 3 = 4$",
+        "$10 + y + 3 = 4$"
+      ],
+      "answer": 1,
+      "explanation": "Trước dấu ngoặc có dấu trừ nên khi bỏ ngoặc phải đổi dấu tất cả các số hạng bên trong: $10 - y - 3 = 4$."
+    },
+    {
+      "id": "cv7-42",
+      "question": "Cho đẳng thức $15 - (z - 6) = 8$. Bước biến đổi nào sau đây đúng?",
+      "options": [
+        "$15 - z - 6 = 8$",
+        "$15 + z + 6 = 8$",
+        "$15 - z + 6 = 8$",
+        "$15 + z - 6 = 8$"
+      ],
+      "answer": 2,
+      "explanation": "Bỏ ngoặc có dấu trừ đằng trước, đổi dấu $-6$ thành $+6$: $15 - z + 6 = 8$."
+    },
+    {
+      "id": "cv7-43",
+      "question": "Tìm $t$, biết: $12 - (t + 2) = 10$",
+      "options": [
+        "$t = 0$",
+        "$t = 4$",
+        "$t = -4$",
+        "$t = 20$"
+      ],
+      "answer": 0,
+      "explanation": "$12 - t - 2 = 10 \\Rightarrow 10 - t = 10 \\Rightarrow t = 10 - 10 = 0$."
+    },
+    {
+      "id": "cv7-44",
+      "question": "Tìm $m$, biết: $7 - (m - 3) = 5$",
+      "options": [
+        "$m = -1$",
+        "$m = 5$",
+        "$m = -5$",
+        "$m = 1$"
+      ],
+      "answer": 1,
+      "explanation": "$7 - m + 3 = 5 \\Rightarrow 10 - m = 5 \\Rightarrow m = 10 - 5 = 5$."
+    },
+    {
+      "id": "cv7-45",
+      "question": "Tìm $n$, biết: $(2n - 1) - (n + 4) = 0$",
+      "options": [
+        "$n = 3$",
+        "$n = -3$",
+        "$n = 5$",
+        "$n = -5$"
+      ],
+      "answer": 2,
+      "explanation": "$2n - 1 - n - 4 = 0 \\Rightarrow n - 5 = 0 \\Rightarrow n = 5$."
+    },
+    {
+      "id": "cv7-46",
+      "question": "Tìm $p$, biết: $(3p + 2) - (2p - 5) = 10$",
+      "options": [
+        "$p = 3$",
+        "$p = 13$",
+        "$p = 7$",
+        "$p = 17$"
+      ],
+      "answer": 0,
+      "explanation": "$3p + 2 - 2p + 5 = 10 \\Rightarrow p + 7 = 10 \\Rightarrow p = 10 - 7 = 3$."
+    },
+    {
+      "id": "cv7-47",
+      "question": "Tìm $k$, biết: $\\frac{5}{11} - \\left(k + \\frac{5}{11}\\right) = -\\frac{3}{11}$",
+      "options": [
+        "$k = -\\frac{3}{11}$",
+        "$k = \\frac{13}{11}$",
+        "$k = \\frac{3}{11}$",
+        "$k = -\\frac{13}{11}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\frac{5}{11} - k - \\frac{5}{11} = -\\frac{3}{11} \\Rightarrow -k = -\\frac{3}{11} \\Rightarrow k = \\frac{3}{11}$."
+    },
+    {
+      "id": "cv7-48",
+      "question": "Tìm $ab$ (coi $ab$ là một ẩn số), biết: $\\frac{7}{13} - \\left(\\frac{7}{13} - ab\\right) = -9$",
+      "options": [
+        "$ab = 9$",
+        "$ab = -9$",
+        "$ab = 0$",
+        "$ab = \\frac{14}{13}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\frac{7}{13} - \\frac{7}{13} + ab = -9 \\Rightarrow ab = -9$."
+    },
+    {
+      "id": "cv7-49",
+      "question": "Tìm $bc$ (coi $bc$ là một ẩn số), biết: $(2bc - 3) - (bc - 5) = (bc + 2) - (bc - 1)$",
+      "options": [
+        "$bc = 1$",
+        "$bc = -1$",
+        "$bc = 5$",
+        "$bc = -5$"
+      ],
+      "answer": 0,
+      "explanation": "$2bc - 3 - bc + 5 = bc + 2 - bc + 1 \\Rightarrow bc + 2 = 3 \\Rightarrow bc = 3 - 2 = 1$."
+    },
+    {
+      "id": "cv7-50",
+      "question": "Cho đẳng thức $a - (b - c) = d$. Nếu rút $b$ theo $a, c, d$, công thức nào đúng?",
+      "options": [
+        "$b = a - c - d$",
+        "$b = a + c + d$",
+        "$b = a + c - d$",
+        "$b = d - a - c$"
+      ],
+      "answer": 2,
+      "explanation": "$a - b + c = d$. Chuyển $-b$ sang vế phải thành $+b$ và chuyển $d$ sang vế trái thành $-d$: $b = a + c - d$."
+    }
+  ]
+}
